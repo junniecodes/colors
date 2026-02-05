@@ -1,0 +1,12 @@
+{
+  "name": "mood-palette",
+  "version": "1.0.0",
+  "description": "Daily color palettes based on your mood, daily goals, and yearly aspirations",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Open index.html in a browser to test\""
+  },
+  "keywords": ["color", "palette", "mood", "goals", "daily"],
+  "license": "MIT"
+}
