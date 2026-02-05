@@ -12,28 +12,34 @@
   let selectedYearlyGoals = new Set();
   let currentPalette = null;
 
-  // --- DOM References ---
+  // --- DOM References (assigned in init after DOMContentLoaded) ---
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => document.querySelectorAll(sel);
 
-  const moodGrid = $("#mood-grid");
-  const dailyGoalGrid = $("#daily-goal-grid");
-  const yearlyGoalGrid = $("#yearly-goal-grid");
-  const btnGenerate = $("#btn-generate");
-  const paletteResult = $("#palette-result");
-  const paletteColors = $("#palette-colors");
-  const paletteDate = $("#palette-date");
-  const paletteMessage = $("#palette-message");
-  const paletteTags = $("#palette-tags");
-  const yearlyGoalsSummary = $("#yearly-goals-summary");
-  const yearlyBadgeText = $("#yearly-badge-text");
-  const historyList = $("#history-list");
-  const historyEmpty = $("#history-empty");
-  const historyActions = $("#history-actions");
-  const toast = $("#toast");
+  let moodGrid, dailyGoalGrid, yearlyGoalGrid, btnGenerate;
+  let paletteResult, paletteColors, paletteDate, paletteMessage, paletteTags;
+  let yearlyGoalsSummary, yearlyBadgeText;
+  let historyList, historyEmpty, historyActions;
+  let toast;
 
   // --- Initialize ---
   function init() {
+    moodGrid = $("#mood-grid");
+    dailyGoalGrid = $("#daily-goal-grid");
+    yearlyGoalGrid = $("#yearly-goal-grid");
+    btnGenerate = $("#btn-generate");
+    paletteResult = $("#palette-result");
+    paletteColors = $("#palette-colors");
+    paletteDate = $("#palette-date");
+    paletteMessage = $("#palette-message");
+    paletteTags = $("#palette-tags");
+    yearlyGoalsSummary = $("#yearly-goals-summary");
+    yearlyBadgeText = $("#yearly-badge-text");
+    historyList = $("#history-list");
+    historyEmpty = $("#history-empty");
+    historyActions = $("#history-actions");
+    toast = $("#toast");
+
     renderMoodGrid();
     renderDailyGoalGrid();
     renderYearlyGoalGrid();

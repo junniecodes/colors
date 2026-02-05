@@ -5,7 +5,7 @@
  * to harmonious color palettes.
  */
 
-const ColorEngine = (() => {
+window.ColorEngine = (() => {
   // --- Color Psychology Mappings ---
   // Each mood maps to a set of base hues (HSL hue degrees), saturation ranges, and lightness ranges.
   const MOOD_PROFILES = {

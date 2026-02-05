@@ -3,7 +3,7 @@
  * and user preferences using localStorage.
  */
 
-const Storage = (() => {
+window.Storage = (() => {
   const KEYS = {
     YEARLY_GOALS: "moodpalette_yearly_goals",
     PALETTE_HISTORY: "moodpalette_history",
